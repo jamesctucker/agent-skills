@@ -27,4 +27,4 @@ cp -r cite-sources ~/.claude/skills/
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE)
